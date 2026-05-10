@@ -34,13 +34,13 @@ export default function MomIntro() {
           />
           <div className="relative w-full h-full rounded-full border-4 border-white/50 overflow-hidden shadow-2xl z-10">
             {/* Using a placeholder for now, user can replace it */}
-            <Image
-              src="https://images.unsplash.com/photo-1544717305-2782549b5136?w=800&auto=format&fit=crop&q=60"
-              alt="My Beautiful Mom"
-              fill
-              className="object-cover"
-              sizes="(max-width: 768px) 256px, 320px"
-            />
+              <Image
+                src="/photos/20241101_201939.jpg"
+                alt="My Beautiful Mom"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 256px, 320px"
+              />
           </div>
         </div>
 

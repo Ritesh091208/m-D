@@ -8,7 +8,6 @@ import EmotionalLetter from "@/components/EmotionalLetter";
 import PhotoGallery from "@/components/PhotoGallery";
 import Wishes from "@/components/Wishes";
 import ReasonsWhy from "@/components/ReasonsWhy";
-import SurpriseVideo from "@/components/SurpriseVideo";
 import FinalCelebration from "@/components/FinalCelebration";
 import ThreeBackground from "@/components/ThreeBackground";
 import LettersThroughYears from "@/components/LettersThroughYears";
@@ -43,7 +42,6 @@ export default function Home() {
       <EmotionalLetter />
       <ThankYouWall />
       <PhotoGallery />
-      <SurpriseVideo />
       <Wishes />
       <Trophy />
       <FinalCelebration />

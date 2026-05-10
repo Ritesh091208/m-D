@@ -6,12 +6,12 @@ import { Sparkles } from "lucide-react";
 import Image from "next/image";
 
 const wishes = [
-  { text: "You are my first teacher and forever hero ❤️", image: "https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=800&auto=format&fit=crop&q=60" },
-  { text: "Your love is my greatest blessing.", image: "https://images.unsplash.com/photo-1609220136736-443140cffec6?w=800&auto=format&fit=crop&q=60" },
-  { text: "Thank you for making life beautiful.", image: "https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=800&auto=format&fit=crop&q=60" },
-  { text: "I can never repay your sacrifices.", image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=800&auto=format&fit=crop&q=60" },
-  { text: "You are the heartbeat of our family.", image: "https://images.unsplash.com/photo-1511895426328-dc8714191300?w=800&auto=format&fit=crop&q=60" },
-  { text: "Every smile of mine begins with you.", image: "https://images.unsplash.com/photo-1550927312-32a5df1ab0b3?w=800&auto=format&fit=crop&q=60" }
+  { text: "You are my first teacher and forever hero ❤️", image: "/photos/IMG_20240504_190729.jpg" },
+  { text: "Your love is my greatest blessing.", image: "/photos/IMG_20240505_123037.jpg" },
+  { text: "Thank you for making life beautiful.", image: "/photos/IMG_20240505_123440.jpg" },
+  { text: "I can never repay your sacrifices.", image: "/photos/IMG_20240505_123643.jpg" },
+  { text: "You are the heartbeat of our family.", image: "/photos/IMG_20240505_124253.jpg" },
+  { text: "Every smile of mine begins with you.", image: "/photos/IMG_20240717_173830.jpg" }
 ];
 
 export default function Wishes() {

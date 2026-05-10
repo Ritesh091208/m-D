@@ -5,10 +5,10 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 
 const images = [
-  "https://images.unsplash.com/photo-1511895426328-dc8714191300?w=800&auto=format&fit=crop&q=60",
-  "https://images.unsplash.com/photo-1609220136736-443140cffec6?w=800&auto=format&fit=crop&q=60",
-  "https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=800&auto=format&fit=crop&q=60",
-  "https://images.unsplash.com/photo-1550927312-32a5df1ab0b3?w=800&auto=format&fit=crop&q=60"
+  "/photos/IMG-20231208-WA0137.jpg",
+  "/photos/IMG-20240515-WA0012.jpg",
+  "/photos/IMG-20240515-WA0017.jpg",
+  "/photos/IMG-20240515-WA0019.jpg"
 ];
 
 export default function ChildhoodSlider() {
