@@ -7,11 +7,11 @@ import { useState } from "react";
 import { X } from "lucide-react";
 
 const photos = [
-  { id: 1, src: "https://images.unsplash.com/photo-1511895426328-dc8714191300?w=800&auto=format&fit=crop&q=60", alt: "Family memory", span: "md:col-span-2 md:row-span-2" },
-  { id: 2, src: "https://images.unsplash.com/photo-1609220136736-443140cffec6?w=800&auto=format&fit=crop&q=60", alt: "Mom and child", span: "md:col-span-1 md:row-span-1" },
-  { id: 3, src: "https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=800&auto=format&fit=crop&q=60", alt: "Beautiful flowers", span: "md:col-span-1 md:row-span-2" },
-  { id: 4, src: "https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=800&auto=format&fit=crop&q=60", alt: "Childhood play", span: "md:col-span-1 md:row-span-1" },
-  { id: 5, src: "https://images.unsplash.com/photo-1550927312-32a5df1ab0b3?w=800&auto=format&fit=crop&q=60", alt: "Holding hands", span: "md:col-span-2 md:row-span-1" },
+  { id: 1, src: "/photos/IMG-20240921-WA0142.jpg", alt: "Mom's smile", span: "md:col-span-2 md:row-span-2" },
+  { id: 2, src: "/photos/IMG-20240921-WA0260.jpg", alt: "Mom and child", span: "md:col-span-1 md:row-span-1" },
+  { id: 3, src: "/photos/IMG-20240921-WA0266.jpg", alt: "Beautiful flowers", span: "md:col-span-1 md:row-span-2" },
+  { id: 4, src: "/photos/IMG-20240922-WA0013.jpg", alt: "Childhood play", span: "md:col-span-1 md:row-span-1" },
+  { id: 5, src: "/photos/IMG-20240922-WA0015.jpg", alt: "Holding hands", span: "md:col-span-2 md:row-span-1" },
 ];
 
 export default function PhotoGallery() {

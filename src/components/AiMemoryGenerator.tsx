@@ -43,17 +43,17 @@ export default function AiMemoryGenerator() {
         whileTap={{ scale: 0.95 }}
         onClick={generateMemory}
         disabled={isGenerating}
-        className="glass px-8 py-4 rounded-full text-xl font-medium text-pink-600 dark:text-pink-300 border-2 border-pink-300 flex items-center gap-3 hover:bg-pink-100 dark:hover:bg-pink-900/40 transition-all disabled:opacity-50"
+        className="glass px-8 py-4 rounded-full text-xl font-medium text-pink-600 dark:text-pink-300 border-2 border-pink-300 flex items-center gap-3 hover:bg-pink-100 dark:hover:bg-pink-900/40 transition-all disabled:opacity-50 relative z-20 cursor-pointer"
       >
         <RefreshCcw className={`w-6 h-6 ${isGenerating ? 'animate-spin' : ''}`} />
         {isGenerating ? "Finding a memory..." : "Reveal a Memory"}
       </motion.button>
 
-      <div className="mt-12 h-64 w-full max-w-2xl flex items-center justify-center">
+      <div className="mt-12 h-64 w-full max-w-2xl flex items-center justify-center relative z-10">
         <AnimatePresence mode="wait">
           {activeMemory && !isGenerating && (
             <motion.div
-              key={activeMemory.text}
+              key={activeMemory.text + Date.now()}
               initial={{ opacity: 0, scale: 0.8, y: 20 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.8, y: -20 }}
