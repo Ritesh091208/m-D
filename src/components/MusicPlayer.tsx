@@ -12,15 +12,36 @@ export default function MusicPlayer() {
 
   useEffect(() => {
     // Create audio element
-    audioRef.current = new Audio("https://cdn.pixabay.com/download/audio/2022/03/10/audio_5119dc2b7c.mp3?filename=beautiful-piano-122700.mp3");
-    audioRef.current.loop = true;
-    audioRef.current.volume = 0.5;
+    const audio = new Audio("https://cdn.pixabay.com/download/audio/2022/03/10/audio_5119dc2b7c.mp3?filename=beautiful-piano-122700.mp3");
+    audio.loop = true;
+    audio.volume = 0.5;
+    audioRef.current = audio;
+
+    const handleFirstInteraction = () => {
+      if (audioRef.current && audioRef.current.paused) {
+        audioRef.current.play()
+          .then(() => setIsPlaying(true))
+          .catch(e => console.log("Audio play failed", e));
+      }
+      // Clean up listeners after first interaction
+      window.removeEventListener("click", handleFirstInteraction);
+      window.removeEventListener("scroll", handleFirstInteraction);
+      window.removeEventListener("touchstart", handleFirstInteraction);
+    };
+
+    // Add listeners for various interactions to guarantee autoplay
+    window.addEventListener("click", handleFirstInteraction, { once: true });
+    window.addEventListener("scroll", handleFirstInteraction, { once: true });
+    window.addEventListener("touchstart", handleFirstInteraction, { once: true });
 
     return () => {
       if (audioRef.current) {
         audioRef.current.pause();
         audioRef.current = null;
       }
+      window.removeEventListener("click", handleFirstInteraction);
+      window.removeEventListener("scroll", handleFirstInteraction);
+      window.removeEventListener("touchstart", handleFirstInteraction);
     };
   }, []);
 

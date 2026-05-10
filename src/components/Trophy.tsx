@@ -55,6 +55,10 @@ export default function Trophy() {
           <p className="font-[family-name:var(--font-kalam)] text-xl text-gray-700 dark:text-gray-300">
             Presented with infinite love and gratitude for a lifetime of sacrifices, unconditional love, and endless patience.
           </p>
+          <div className="w-full h-px bg-gradient-to-r from-transparent via-yellow-400 to-transparent my-6" />
+          <p className="font-[family-name:var(--font-kalam)] text-lg text-pink-600 dark:text-pink-300 font-bold">
+            "Today, I want to make a special promise to you: I will work my absolute hardest and score 95%+ marks in my Class 10 exams to make you the proudest mother in the world!"
+          </p>
         </div>
       </motion.div>
     </section>
